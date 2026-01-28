@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* La 5 Frati - Forest Retreat Palette */
+    /* Background: #FDF8F3 - warm cream */
+    --background: 33 50% 97%;
+    --foreground: 150 30% 14%;
+
+    /* Card */
+    --card: 33 40% 98%;
+    --card-foreground: 150 30% 14%;
+
+    /* Popover */
+    --popover: 33 50% 97%;
+    --popover-foreground: 150 30% 14%;
+
+    /* Primary: #2D5A3D - deep forest green */
+    --primary: 145 33% 27%;
+    --primary-foreground: 33 50% 97%;
+
+    /* Secondary: #8B7355 - warm wood brown */
+    --secondary: 31 24% 44%;
+    --secondary-foreground: 33 50% 97%;
+
+    /* Muted */
+    --muted: 33 20% 92%;
+    --muted-foreground: 150 15% 40%;
+
+    /* Accent: #D4A574 - warm cream accent */
+    --accent: 28 50% 65%;
+    --accent-foreground: 150 30% 14%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 33 50% 97%;
+
+    /* Border & Input */
+    --border: 33 25% 88%;
+    --input: 33 25% 88%;
+
+    /* Ring (focus) */
+    --ring: 145 33% 27%;
+
+    /* Border Radius */
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "variant": "classic",
+  "timestamp": "2026-01-25T16:20:00.000Z",
+  "build": {
+    "status": "passed",
+    "errors": 0,
+    "warnings": 0,
+    "output": {
+      "static_pages": 4,
+      "first_load_js": "99.9 kB",
+      "page_size": "12.7 kB"
+    }
+  },
+  "checks": {
+    "typescript": "passed",
+    "compilation": "passed",
+    "static_generation": "passed"
+  },
+  "components": [
+    "Navbar",
+    "Hero",
+    "Gallery",
+    "Amenities",
+    "Events",
+    "Testimonials",
+    "About",
+    "Contact",
+    "Footer"
+  ],
+  "layout_style": "Traditional, elegant layout with generous whitespace and refined typography",
+  "features": {
+    "responsive": true,
+    "mobile_nav": true,
+    "lightbox_gallery": true,
+    "contact_form": true,
+    "testimonial_carousel": true
+  }
+}
